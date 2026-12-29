@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <span class="eyebrow">A SIMPLE TOOL FOR EVERY DAY</span>
+      <h1>Calculator<span>.</span></h1>
+      <p>A little help with the numbers.</p>
+    </header>
+    <section class="calculator" aria-label="Calculator">
+      <div class="screen">
+        <div id="expression" class="expression" aria-hidden="true">&nbsp;</div>
+        <output id="display" aria-live="polite" aria-atomic="true" aria-label="Result">0</output>
+      </div>
+      <div class="keys">
+        <button class="utility" data-action="clear">AC</button>
+        <button class="utility" data-action="sign" aria-label="Change sign">+/−</button>
+        <button class="utility" data-action="backspace" aria-label="Backspace">⌫</button>
+        <button class="operator" data-action="operator" data-value="/" aria-label="Divide">÷</button>
+        <button data-action="digit" data-value="7">7</button>
+        <button data-action="digit" data-value="8">8</button>
+        <button data-action="digit" data-value="9">9</button>
+        <button class="operator" data-action="operator" data-value="*" aria-label="Multiply">×</button>
+        <button data-action="digit" data-value="4">4</button>
+        <button data-action="digit" data-value="5">5</button>
+        <button data-action="digit" data-value="6">6</button>
+        <button class="operator" data-action="operator" data-value="-" aria-label="Subtract">−</button>
+        <button data-action="digit" data-value="1">1</button>
+        <button data-action="digit" data-value="2">2</button>
+        <button data-action="digit" data-value="3">3</button>
+        <button class="operator" data-action="operator" data-value="+" aria-label="Add">+</button>
+        <button class="zero" data-action="digit" data-value="0">0</button>
+        <button data-action="decimal" aria-label="Decimal point">.</button>
+        <button class="equals" data-action="equals" aria-label="Equals">=</button>
+      </div>
+    </section>
+    <p class="hint">Use your keyboard, too. Press Esc to clear.</p>
+  </main>
+</body>
+</html>
